@@ -1,0 +1,31 @@
+cat > .gitignore <<'EOF'
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Node / Angular
+node_modules/
+dist/
+.angular/
+
+# Go binaries
+*.exe
+*.out
+*.test
+/backend/product-service/api
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Private keys
+*.pem
+*.key
+EOF
